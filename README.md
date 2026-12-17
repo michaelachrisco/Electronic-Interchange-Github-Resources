@@ -65,6 +65,9 @@ JSON output based on a schema written in JSON. See [EDI](https://github.com/jf-t
 - [notpeter/edicat](https://github.com/notpeter/edicat) - Print and concatenate X12 and Edifact EDI
 - [clarkema/x12pp](https://github.com/clarkema/x12pp) - Fast cross-platform X12 pretty-printer in Rust
 - [datawharf-tools/x12diff](https://github.com/datawharf-tools/x12diff) - (Kotlin/JVM) Offline CLI for healthcare X12: 834 member diff, 835 remittance to CSV, 837-to-835 reconciliation and 999/277CA rejection tracing
+- [dnoe/x12lint](https://github.com/dnoe/x12lint) - (Go) Offline CLI, library, and MCP server for ANSI X12 validation, SNIP/HIPAA linting, 997/999 ACK checks, and PHI redaction
+- [dnoe/edifactlint](https://github.com/dnoe/edifactlint) - (Go) Offline CLI, library, and MCP server for UN/EDIFACT interchange linting, segment inspection, and PII redaction
+- [dnoe/as2send](https://github.com/dnoe/as2send) - (Go) Offline CLI for sending, signing, encrypting, and inspecting RFC 4130 AS2 messages and MDN receipts
 
 
 ## Systems or Paid Services
@@ -83,6 +86,9 @@ JSON output based on a schema written in JSON. See [EDI](https://github.com/jf-t
 - [EDI Platform](https://www.stedi.com/edi-platform) - Simplify your EDI. Onboard partners fast. Integrate once.
 - [smooks/smooks-edi-cartridge](https://github.com/smooks/smooks-edi-cartridge) - Smooks EDI & EDIFACT cartridges for reading as well as writing EDI.
 - [blueseerERP/blueseer](https://github.com/blueseerERP/blueseer) - A Free ERP and EDI solution for the manufacturing community.
+- [X12Hook](https://x12hook.dev) - Hosted ANSI X12 EDI parser, validator, generator, and SFTP-to-JSON webhook API with HIPAA guards and 997/999 ACKs
+- [EDIFACTHook](https://edifacthook.dev) - Hosted UN/EDIFACT parser, validator, generator, and JSON webhook API supporting CONTRL/APERAK ACKs and DCSA projections
+- [AS2Hook](https://as2hook.dev) - Managed AS2 (RFC 4130) EDI gateway handling S/MIME signing, encryption, compression, and sync/async MDNs bridged to JSON webhooks
 
 ## Examples
 - [Healthcare-Data-Insight/api-examples](https://github.com/Healthcare-Data-Insight/api-examples) - X12 EDI Converter API and Java parser usage examples
