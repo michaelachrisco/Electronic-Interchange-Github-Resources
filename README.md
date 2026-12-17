@@ -97,6 +97,7 @@ JSON output based on a schema written in JSON. See [EDI](https://github.com/jf-t
 - [EDI Guide Catalog](https://www.stedi.com/edi/catalog) - An open directory of the most-requested Stedi Guides, interactive EDI specifications that let you instantly validate EDI documents.
 - [EDIFACT Reference](https://www.stedi.com/edi/edifact) - Free online viewer for all releases of EDIFACT specifications.
 - [Stedi/awesome-edi](https://github.com/Stedi/awesome-edi) - List by Stedi of related resources.
+- [ware2ware/w2w-standard](https://github.com/ware2ware/w2w-standard) - Open JSON standard for warehouse messages (orders, receipts, stock) with X12, EDIFACT and GS1 equivalences (CC BY 4.0).
 
 ## Syntax Highlighters
 - [josesanchezcapo/sublime-x12-highlighting](https://github.com/josesanchezcapo/sublime-x12-highlighting) - Adds syntax highlighting to Sublime for x12 files. Made especially for the healthcare EDI space. (837s, etc.)
@@ -111,6 +112,7 @@ JSON output based on a schema written in JSON. See [EDI](https://github.com/jf-t
 
 ## Free Online EDI editors
 - [EDI Inspector](https://www.stedi.com/edi/inspector) - A tool for inspecting EDI files and getting a free JSON conversion.
+- [ware2ware EDI viewer](https://ware2ware.app/edi-viewer/?utm_source=github) - Free in-browser EDIFACT/EANCOM and X12 validator that explains every segment and field; the file is not uploaded. Also reads X12 saved as XML (BizTalk) or JSON.
 ## Standalone editors
 - [RKDN/x12Tool](https://github.com/RKDN/x12Tool) - A tool for reading and modifying x12/EDI files.
 
