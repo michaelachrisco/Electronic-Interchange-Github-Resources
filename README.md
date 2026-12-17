@@ -116,3 +116,10 @@ JSON output based on a schema written in JSON. See [EDI](https://github.com/jf-t
 
 ## AI created or used
 - [Tediware/tedicli](https://github.com/Tediware/tedicli) - Official command line interface (CLI) tool for Tediware
+
+### COntribution rule
+I have been getting more and more AI Pull Requests. So in order to stem these pull requests projects must be: 
+1. At least one month old. 
+2. On the Pull Request, please comment with your human led account. 
+The Goal is to have tested, working projects that are not just AI generated tools.
+Thanks!
