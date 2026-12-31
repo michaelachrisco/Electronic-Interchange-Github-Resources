@@ -110,7 +110,9 @@ JSON output based on a schema written in JSON. See [EDI](https://github.com/jf-t
 - [kreddys/edi-lens](https://github.com/kreddys/edi-lens) - EDI Lens is a web-based developer tool designed to help view, parse, and understand the structure of X12 EDI Files
 
 ## Free Online EDI editors
+
 - [EDI Inspector](https://www.stedi.com/edi/inspector) - A tool for inspecting EDI files and getting a free JSON conversion.
+- [EDI CSV Parser](https://edicsvparser.com/) - Free in-browser EDI X12 converter and viewer that converts EDI to CSV, JSON, XML and Excel, parsing 850, 810, 835, 837 and 856 files locally, with no upload.
 ## Standalone editors
 - [RKDN/x12Tool](https://github.com/RKDN/x12Tool) - A tool for reading and modifying x12/EDI files.
 
